@@ -102,6 +102,14 @@ jobs:
           use_sarif: 1
           check-images: 1
           extra_dictionary_limit: 20
+          extra_dictionaries:
+            cspell:software-terms/dict/softwareTerms.txt
+            cspell:typescript/dict/typescript.txt
+            cspell:npm/dict/npm.txt
+            cspell:css/dict/css.txt
+            cspell:k8s/dict/k8s.txt
+            cspell:node/dict/node.txt
+            cspell:html/dict/html.txt
           allow-hunspell: false
           load-config-from: |
             {
