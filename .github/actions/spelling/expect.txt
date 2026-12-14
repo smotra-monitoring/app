@@ -20,16 +20,13 @@ CSRF
 css
 CSV
 CWE
-dbdbdb
 debounce
 describedby
 divs
 dropdown
 dvh
-eee
 eslint
 favicon
-ffe
 FHD
 Filesystem
 Firefox
@@ -132,7 +129,6 @@ url
 username
 utils
 UUID
-UUIDv
 validator
 vercel
 versioning
@@ -143,7 +139,7 @@ Vue
 WCAG
 websocket
 workflow
+workflows
 XSS
 yaml
 yml
-
