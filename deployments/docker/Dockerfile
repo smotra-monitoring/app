@@ -15,6 +15,7 @@ RUN npm run build
 # Runtime stage: serve static assets with Nginx as non-root (UID 101, port 8080, temp files and pid in /tmp)
 FROM nginxinc/nginx-unprivileged:alpine
 
+COPY deployments/docker/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/public /usr/share/nginx/html
 
 EXPOSE 8080
